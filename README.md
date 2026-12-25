@@ -32,7 +32,7 @@ pip install -r requirements.txt
 ```
 
 ### 3. Konfigurasi Environment
-Salin file `.env.example` menjadi `.env`, lalu sesuaikan konfigurasi MySQL dan password admin:
+Salin file `.env.example` menjadi `.env`, lalu sesuaikan konfigurasi MySQL (`MYSQL_USER=cn_router_user`, `MYSQL_DB=cn_router_db`, dll.) dan `ADMIN_PASSWORD`:
 ```bash
 cp .env.example .env
 ```
@@ -40,11 +40,11 @@ cp .env.example .env
 ### 4. Jalankan Server
 Jalankan dengan **1 worker async** (wajib `--workers 1` agar rate-limiter & cooldown in-memory sinkron):
 ```bash
-uvicorn main:app --host 0.0.0.0 --port 8670 --workers 1
+uvicorn main:app --host 0.0.0.0 --port 8001 --workers 1
 ```
 Atau di Windows, cukup jalankan `launch.bat`.
 
-Buka dashboard melalui browser di `http://localhost:8670`.
+Buka dashboard melalui browser di `http://localhost:8001`.
 
 ---
 
