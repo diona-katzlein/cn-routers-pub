@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CN-Router — China Models Gateway</title>
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg" />
+  <link rel="stylesheet" href="/static/css/styles.css?v=20261225d" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a href="/" class="brand"><img src="/static/logo.svg" alt="CN-Router" style="width:24px;height:24px;vertical-align:middle;margin-right:6px" />CN-Router <span class="badge">v1.0</span></a>
+      <nav class="nav-links" id="main-nav" style="display:none">
+        <a href="#chat" class="nav-link active" data-tab="chat">Web Chat</a>
+        <a href="#providers" class="nav-link" data-tab="providers">Providers &amp; Pool</a>
+        <a href="#aliases" class="nav-link" data-tab="aliases">Aliases</a>
+        <a href="#keys" class="nav-link" data-tab="keys">API Keys</a>
+        <a href="#logs" class="nav-link" data-tab="logs">Live Logs</a>
+        <button id="logout-btn" onclick="doLogout()" style="display:none;background:rgba(239,68,68,0.15);color:#ef4444;margin-left:8px">Keluar</button>
+      </nav>
+    </header>
+    <main class="main-content" id="app"></main>
+  </div>
+  <script src="/static/js/cn-router-flow.js"></script>
+<script src="/static/js/app.js?v=20261226e"></script>
+</body>
+</html>
